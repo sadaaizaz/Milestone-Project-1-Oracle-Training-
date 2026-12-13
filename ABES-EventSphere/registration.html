@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Register | ABES EventSphere</title>
+<meta name="description" content="Register for a college event.">
+<link rel="icon" href="images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/responsive.css">
+<script src="js/main.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div id="site-header"></div>
+<main id="main">
+<header class="page-head"><div class="wrap"><h1>Event registration</h1><p>Fill in your details to register. All fields are required.</p></div></header>
+<section class="section"><div class="wrap two-col"><div class="form-card">
+<div class="alert" id="reg-success" hidden tabindex="-1" role="status"></div>
+<form id="reg-form" novalidate><div class="form-grid">
+<div class="field"><label for="name">Student name <span class="req">*</span></label><input id="name" name="name" type="text" autocomplete="name" data-validate="required name"></div>
+<div class="field"><label for="roll">College roll number <span class="req">*</span></label><input id="roll" name="roll" type="text" data-validate="required roll"></div>
+<div class="field"><label for="email">Email address <span class="req">*</span></label><input id="email" name="email" type="email" autocomplete="email" data-validate="required email"></div>
+<div class="field"><label for="phone">Contact number <span class="req">*</span></label><input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="numeric" placeholder="10-digit mobile number" data-validate="required phone"></div>
+<div class="field"><label for="dept">Department <span class="req">*</span></label><select id="dept" name="dept" data-validate="required"><option value="">Select department</option><option>CSE</option><option>CSE (AI and ML)</option><option>CSE (Data Science)</option><option>IT</option><option>ECE</option><option>EEE</option><option>Mechanical</option><option>Civil</option><option>Other</option></select></div>
+<div class="field"><label for="year">Year of study <span class="req">*</span></label><select id="year" name="year" data-validate="required"><option value="">Select year</option><option>1st Year</option><option>2nd Year</option><option>3rd Year</option><option>4th Year</option></select></div>
+<div class="field"><label for="event">Event <span class="req">*</span></label><select id="event" name="event" data-validate="required"></select></div>
+<div class="field"><label for="category">Participation category <span class="req">*</span></label><select id="category" name="category" data-validate="required"><option value="">Select category</option><option>Individual</option><option>Team member</option><option>Volunteer</option><option>Audience</option></select></div>
+<div class="field full"><button class="btn" type="submit">Submit registration</button></div></div></form></div>
+<aside class="form-card"><h2 style="font-size:1.2rem">Your registrations</h2><p class="muted small">Saved in this browser only. This is a demo and does not send data to the college.</p><ul class="reg-list" id="my-regs"></ul></aside></div></section>
+</main>
+<div id="site-footer"></div>
+<script src="js/events.js"></script>
+<script src="js/validation.js"></script>
+<script src="js/registration.js"></script>
+</body>
+</html>

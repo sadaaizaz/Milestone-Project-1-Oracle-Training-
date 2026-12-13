@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | ABES EventSphere</title>
+<meta name="description" content="Contact details and enquiry form.">
+<link rel="icon" href="images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/responsive.css">
+<script src="js/main.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div id="site-header"></div>
+<main id="main">
+<header class="page-head"><div class="wrap"><h1>Contact</h1><p>Questions about an event? Send an enquiry or use the details below.</p></div></header>
+<section class="section"><div class="wrap two-col"><div class="form-card">
+<div class="alert" id="contact-success" hidden tabindex="-1" role="status"><h2>Enquiry recorded</h2><p>This is a demo form, so nothing was sent. Email the address on this page for a real reply.</p></div>
+<form id="contact-form" novalidate><div class="form-grid">
+<div class="field"><label for="c-name">Your name <span class="req">*</span></label><input id="c-name" type="text" autocomplete="name" data-validate="required name"></div>
+<div class="field"><label for="c-email">Email address <span class="req">*</span></label><input id="c-email" type="email" autocomplete="email" data-validate="required email"></div>
+<div class="field full"><label for="c-subject">Subject <span class="req">*</span></label><input id="c-subject" type="text" data-validate="required"></div>
+<div class="field full"><label for="c-msg">Message <span class="req">*</span></label><textarea id="c-msg" rows="5" data-validate="required message"></textarea></div>
+<div class="field full"><button class="btn" type="submit">Send enquiry</button></div></div></form></div>
+<aside class="form-card"><h2 style="font-size:1.2rem">ABES Engineering College</h2>
+<dl class="facts"><div><dt>Address</dt><dd>19th KM Stone, NH-09, Ghaziabad, UP 201009</dd></div><div><dt>Phone</dt><dd><a href="tel:01207135112">0120-7135112</a></dd></div><div><dt>Email</dt><dd><a href="mailto:info@abes.ac.in">info@abes.ac.in</a></dd></div><div><dt>Website</dt><dd><a href="https://www.abes.ac.in/" rel="noopener">www.abes.ac.in</a></dd></div></dl>
+<p class="muted small">Verify these details on the official website before publishing.</p>
+<p><a href="https://aktu.ac.in/" rel="noopener">Dr. A.P.J. Abdul Kalam Technical University</a></p></aside></div></section>
+</main>
+<div id="site-footer"></div>
+<script src="js/validation.js"></script>
+</body>
+</html>

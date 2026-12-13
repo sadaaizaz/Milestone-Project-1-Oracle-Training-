@@ -1,0 +1,22 @@
+/* ABES EventSphere - responsive rules */
+@media (max-width:900px){
+  .hero-grid,.two-col,.detail{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .menu-btn{display:inline-block}
+  .nav-links{display:none;position:absolute;left:0;right:0;top:68px;flex-direction:column;background:var(--bg);border-bottom:1px solid var(--border);padding:.6rem 1.25rem 1rem}
+  .nav-links.open{display:flex}
+  .nav-cta{display:none}
+}
+@media (max-width:640px){
+  .section{padding:2.5rem 0}
+  .hero{padding:2.5rem 0 3rem}
+  .form-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .notice{grid-template-columns:1fr;gap:.3rem}
+  .count b{font-size:1.4rem}
+  .facts div{flex-direction:column;gap:0}
+  .search{max-width:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
