@@ -27,5 +27,3 @@ Open each page; open an event; submit an empty form (errors appear); submit a va
 ## Limitations
 Registrations stay in the visitor's browser. No login, admin dashboard, email or database.
 
-## Deploy
-Push to GitHub, then enable GitHub Pages or drag the folder into Netlify.
